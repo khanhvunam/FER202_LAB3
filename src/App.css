@@ -1,0 +1,188 @@
+#root {
+  width: 100%;
+  text-align: left;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.app-shell.light {
+  background: #f0f4f8;
+  color: #111827;
+}
+
+.app-shell.dark {
+  background: #222222;
+  color: #ffffff;
+}
+
+.student-management {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.light .student-management {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-weight: bold;
+}
+
+.light .eyebrow {
+  color: #0d6efd;
+}
+
+h1 {
+  margin: 4px 0 0;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 0;
+}
+
+.light h1 {
+  color: #111827;
+}
+
+.dark h1 {
+  color: #ffffff;
+}
+
+.student-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+input,
+select {
+  width: 220px;
+  padding: 8px;
+  border: 1px solid #999999;
+  border-radius: 4px;
+}
+
+.light input,
+.light select {
+  background: #ffffff;
+  border-color: #64748b;
+  color: #111827;
+}
+
+button {
+  padding: 8px 12px;
+  border: 1px solid #666666;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  align-items: end;
+  gap: 8px;
+}
+
+.student-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.total-count {
+  margin: 0;
+  font-weight: bold;
+}
+
+.primary-button {
+  background: #0d6efd;
+  color: #ffffff;
+}
+
+.secondary-button,
+.theme-toggle {
+  background: #eeeeee;
+  color: #222222;
+}
+
+.light .secondary-button,
+.light .theme-toggle {
+  background: #e2e8f0;
+  border-color: #64748b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #cccccc;
+}
+
+th {
+  background: #eeeeee;
+  color: #222222;
+}
+
+.light th {
+  background: #dbeafe;
+}
+
+.light td {
+  background: #ffffff;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 600px) {
+  .header-row,
+  .student-form,
+  .form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  select {
+    width: 100%;
+  }
+}
